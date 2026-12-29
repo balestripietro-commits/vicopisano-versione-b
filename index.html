@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="it" data-tp-theme="vicopisano">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://tile.openstreetmap.org; font-src 'self'; media-src 'self' blob:; connect-src 'self' blob: https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Travel Podcasting Comune di Vicopisano</title>
+    <link rel="icon" type="image/webp" href="logo_vicopisano.webp" />
+    <meta name="description" content="Percorso audio a tappe nel Comune di Vicopisano, raccontato da Filippo Brunelleschi. Si apre dal telefono, senza app." />
+    <link rel="canonical" href="https://travelpodcasting.it/vicopisano/" />
+    <meta name="theme-color" content="#245c52" />
+    <link rel="apple-touch-icon" href="assets/icone/apple-touch-icon.png?v=20261210" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Travel Podcasting · Comune di Vicopisano" />
+    <meta property="og:description" content="Percorso audio a tappe nel Comune di Vicopisano, raccontato da Filippo Brunelleschi. Si apre dal telefono, senza app." />
+    <meta property="og:url" content="https://travelpodcasting.it/vicopisano/" />
+    <meta property="og:locale" content="it_IT" />
+    <meta property="og:image" content="https://travelpodcasting.it/vicopisano/assets/og-vicopisano.jpg?v=2" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Vicopisano si racconta passo dopo passo. Percorso audio di otto tappe con Filippo Brunelleschi, con mappa e tracciato." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="assets/leaflet/leaflet.css?v=1.9.4" />
+    <link rel="stylesheet" href="fonts-google.css?v=20261229-ufficiale" />
+    <link rel="stylesheet" href="design-system.css?v=20261001-a11y-audit" />
+    <link rel="stylesheet" href="theme-vicopisano.css?v=20261117-petrona" />
+    <link rel="stylesheet" href="style.css?v=20261229-guida" />
+    <link rel="stylesheet" href="tp-controlli.css?v=20261229-ufficiale" />
+    <link rel="stylesheet" href="mascotte-3d.css?v=20261229-guida" />
+    <link rel="stylesheet" href="versione-b.css?v=1" />
+  </head>
+  <body class="tp-theme-vicopisano">
+<div class="tp-splash" id="tp-splash" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-139.2 50 478.5 100" role="img" aria-label="Comune di Vicopisano"><style>
+.tps{--verde:#245c52;--oro:#e8c36d;--testo:#e8c36d}
+.tps .ch{fill:none;stroke:var(--verde);stroke-width:15;stroke-linecap:round;stroke-linejoin:round}
+.tps .a{animation-duration:8s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:1;animation-fill-mode:both}
+.tps-dx{animation-name:tps-dx}.tps-sx{animation-name:tps-sx}
+.tps-dot{fill:var(--oro);transform-box:fill-box;transform-origin:center;animation-name:tps-dot}
+.tps text{font:700 36px Petrona,Georgia,serif;fill:var(--testo)}
+.tps-t0{animation-name:tps-t0;clip-path:inset(-8px 50% -8px 50%)}
+@keyframes tps-dx{0%{transform:translateX(0.0px)}12.5%{transform:translateX(0.0px)}30.0%{transform:translateX(139.7px)}75.0%{transform:translateX(139.7px)}87.5%{transform:translateX(0.0px)}100%{transform:translateX(0.0px)}}@keyframes tps-sx{0%{transform:translateX(0.0px)}12.5%{transform:translateX(0.0px)}30.0%{transform:translateX(-139.7px)}75.0%{transform:translateX(-139.7px)}87.5%{transform:translateX(0.0px)}100%{transform:translateX(0.0px)}}@keyframes tps-dot{0%{transform:scale(1);opacity:1}3.75%{transform:scale(1);opacity:1}12.5%{transform:scale(0);opacity:0}87.5%{transform:scale(0);opacity:0}96.25%{transform:scale(1);opacity:1}100%{transform:scale(1);opacity:1}}@keyframes tps-t0{0%{clip-path:inset(-8px 50% -8px 50%)}12.5%{clip-path:inset(-8px 50% -8px 50%)}30.0%{clip-path:inset(-8px -3% -8px -3%)}75.0%{clip-path:inset(-8px -3% -8px -3%)}87.5%{clip-path:inset(-8px 50% -8px 50%)}100%{clip-path:inset(-8px 50% -8px 50%)}}
+@media (prefers-reduced-motion:reduce){.tps .a{animation:none}.tps [class*="tps-t"]{display:none}}
+</style><g class="tps"><g class="a tps-sx"><path class="ch" d="M52 62 L30 88 Q22 100 30 112 L52 138 M82 62 L60 88 Q52 100 60 112 L82 138"/></g><g class="a tps-dx"><path class="ch" transform="matrix(-1 0 0 1 200 0)" d="M52 62 L30 88 Q22 100 30 112 L52 138 M82 62 L60 88 Q52 100 60 112 L82 138"/></g><circle class="a tps-dot" cx="100" cy="100" r="15"/><g class="a tps-t0"><image href="logo_vicopisano.webp" x="-36.745000000000005" y="50.0" width="80" height="100" preserveAspectRatio="xMidYMid meet"/><text x="51.254999999999995" y="93.5">Comune di</text><text x="51.254999999999995" y="130.2">Vicopisano</text></g></g></svg></svg></div>
+<script src="tp-avvio.js?v=20261229-guida"></script>
+<script src="mascotte-3d-avvio.js?v=20261229-guida"></script>
+    <div class="announcement-strip" aria-hidden="true">
+      <div id="announcement-track" class="announcement-track"></div>
+    </div>
+    <a class="skip-link" href="#main-content">Vai al contenuto principale</a>
+
+    <div
+      id="onboarding-overlay"
+      class="onboarding-overlay is-hidden"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="onboarding-title"
+      aria-describedby="onboarding-hint"
+    >
+      <div class="onboarding-card translated-content">
+        <p class="onboarding-kicker">Travel podcasting</p>
+        <h2 id="onboarding-title">Scegli la lingua per iniziare il percorso</h2>
+        <p id="onboarding-hint" class="onboarding-hint">Potrai cambiarla in ogni momento.</p>
+        <div
+          id="onboarding-language-chips"
+          class="language-chips onboarding-language-chips"
+          aria-label="Seleziona lingua"
+        ></div>
+        <div id="onboarding-guide-choice" class="onboarding-guide-choice" hidden>
+          <button type="button" id="onboarding-guide-yes" class="guide-button guide-button-primary onboarding-guide-button">Sì, mostrami</button>
+          <button type="button" id="onboarding-guide-no" class="guide-button guide-button-secondary onboarding-guide-button">No, inizio subito</button>
+        </div>
+        <form id="onboarding-email-form" class="onboarding-email-form" hidden novalidate>
+          <label id="onboarding-email-label" class="onboarding-email-label" for="onboarding-email-input">La tua email</label>
+          <input id="onboarding-email-input" class="onboarding-email-input" type="email" name="email" inputmode="email" autocomplete="email" placeholder="nome@esempio.it" required />
+          <input type="text" name="website" class="onboarding-email-trap" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <label class="onboarding-email-consent">
+            <input id="onboarding-email-consent" type="checkbox" name="consent" required />
+            <span id="onboarding-email-consent-text">Acconsento a ricevere novità su Travel podcasting e sul percorso. Posso cancellarmi in ogni momento.</span>
+          </label>
+          <p id="onboarding-email-error" class="onboarding-email-error" role="alert" hidden></p>
+          <div class="onboarding-email-actions">
+            <button type="button" id="onboarding-email-skip" class="guide-button guide-button-secondary onboarding-email-button">Salta</button>
+            <button type="submit" id="onboarding-email-submit" class="guide-button guide-button-primary onboarding-email-button">Continua</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <div id="guide-layer" class="guide-layer is-hidden" role="dialog" aria-modal="true" aria-labelledby="guide-step-text" aria-live="polite">
+      <div id="guide-card" class="guide-card">
+        <p id="guide-step-text"></p>
+          <div class="guide-actions">
+            <button type="button" id="guide-skip-button" class="guide-button guide-button-secondary" aria-label="Chiudi"><span translate="no" class="material-symbols-rounded" aria-hidden="true">close</span></button>
+            <button type="button" id="guide-prev-button" class="guide-button guide-button-secondary" aria-label="Indietro"><span translate="no" class="material-symbols-rounded" aria-hidden="true">arrow_back</span></button>
+            <button type="button" id="guide-next-button" class="guide-button guide-button-primary" aria-label="Avanti"><svg viewBox="0 0 200 200" aria-hidden="true" focusable="false"><path transform="matrix(-1 0 0 1 200 0)" d="M52 62 L30 88 Q22 100 30 112 L52 138 M82 62 L60 88 Q52 100 60 112 L82 138" fill="none" stroke="currentColor" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+      </div>
+      <div id="guide-exit-confirm" class="guide-exit-confirm" role="alertdialog" aria-modal="true" aria-labelledby="guide-exit-confirm-title" hidden>
+        <h2 id="guide-exit-confirm-title"></h2>
+        <div class="guide-exit-confirm-actions">
+          <button type="button" id="guide-exit-confirm-cancel" class="guide-button guide-button-secondary"></button>
+          <button type="button" id="guide-exit-confirm-accept" class="guide-button guide-button-primary"></button>
+        </div>
+      </div>
+    </div>
+
+    <div
+      id="language-unavailable-modal"
+      class="language-unavailable-modal is-hidden"
+      role="alertdialog"
+      aria-modal="true"
+      aria-labelledby="language-unavailable-title"
+      aria-describedby="language-unavailable-message"
+      hidden
+    >
+      <div class="language-unavailable-card">
+        <h2 id="language-unavailable-title">Lingua non disponibile</h2>
+        <p id="language-unavailable-message"></p>
+        <button type="button" id="language-unavailable-close" class="guide-button guide-button-primary language-unavailable-close">
+          <span translate="no" class="material-symbols-rounded" aria-hidden="true">close</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="app-shell">
+      <header class="site-header">
+        <div class="brand-lockup">
+          <div class="brand-anim"><a class="brand-link" id="brand-link" href="https://travelpodcasting.it/" target="_blank" rel="noopener" aria-label="Travel Podcasting"><svg xmlns="http://www.w3.org/2000/svg" viewBox="10.0 50 475.0 100" role="img" aria-label="Travel Podcasting, Comune di Vicopisano"><style>
+.tph{--verde:#245c52;--oro:#e8c36d;--testo:#e8c36d}
+.tph .ch{fill:none;stroke:var(--verde);stroke-width:15;stroke-linecap:round;stroke-linejoin:round}
+.tph .a{animation-duration:48s;animation-timing-function:cubic-bezier(.65,0,.35,1);animation-iteration-count:infinite;animation-fill-mode:both}
+.tph-dx{animation-name:tph-dx}.tph-sx{animation-name:tph-sx}
+.tph-dot{fill:var(--oro);transform-box:fill-box;transform-origin:center;animation-name:tph-dot}
+.tph text{font:700 36px Petrona,Georgia,serif;fill:var(--testo)}
+.tph-t0{animation-name:tph-t0;clip-path:inset(-8px 100% -8px 0)}.tph-t1{animation-name:tph-t1;clip-path:inset(-8px 100% -8px 0)}
+@keyframes tph-dx{0%{transform:translateX(0.0px)}12.083%{transform:translateX(0.0px)}20.0%{transform:translateX(285.5px)}27.5%{transform:translateX(285.5px)}35.417%{transform:translateX(0.0px)}62.083%{transform:translateX(0.0px)}70.0%{transform:translateX(194.9px)}77.5%{transform:translateX(194.9px)}85.417%{transform:translateX(0.0px)}100%{transform:translateX(0.0px)}}@keyframes tph-dot{0%{transform:scale(1);opacity:1}10.417%{transform:scale(1);opacity:1}12.083%{transform:scale(0);opacity:0}35.417%{transform:scale(0);opacity:0}37.083%{transform:scale(1);opacity:1}60.417%{transform:scale(1);opacity:1}62.083%{transform:scale(0);opacity:0}85.417%{transform:scale(0);opacity:0}87.083%{transform:scale(1);opacity:1}100%{transform:scale(1);opacity:1}}@keyframes tph-t0{0%{clip-path:inset(-8px 100% -8px 0)}12.083%{clip-path:inset(-8px 100% -8px 0)}20.0%{clip-path:inset(-8px -3% -8px -3%)}27.5%{clip-path:inset(-8px -3% -8px -3%)}35.417%{clip-path:inset(-8px 100% -8px 0)}100%{clip-path:inset(-8px 100% -8px 0)}}@keyframes tph-t1{0%{clip-path:inset(-8px 100% -8px 0)}62.083%{clip-path:inset(-8px 100% -8px 0)}70.0%{clip-path:inset(-8px -3% -8px -3%)}77.5%{clip-path:inset(-8px -3% -8px -3%)}85.417%{clip-path:inset(-8px 100% -8px 0)}100%{clip-path:inset(-8px 100% -8px 0)}}
+@media (prefers-reduced-motion:reduce){.tph .a{animation:none}.tph [class*="tph-t"]{display:none}}
+</style><g class="tph"><g><path class="ch" d="M52 62 L30 88 Q22 100 30 112 L52 138 M82 62 L60 88 Q52 100 60 112 L82 138"/></g><g class="a tph-dx"><path class="ch" transform="matrix(-1 0 0 1 200 0)" d="M52 62 L30 88 Q22 100 30 112 L52 138 M82 62 L60 88 Q52 100 60 112 L82 138"/></g><circle class="a tph-dot" cx="100" cy="100" r="15"/><g class="a tph-t0"><image href="logo_vicopisano.webp" x="102" y="50.0" width="80" height="100" preserveAspectRatio="xMidYMid meet"/><text x="190" y="93.5">Comune di</text><text x="190" y="130.2">Vicopisano</text></g><g class="a tph-t1"><text x="102" y="93.5">Travel</text><text x="102" y="130.2">Podcasting</text></g></g></svg></a></div>
+          <span class="brand-sr" id="brand-name">Travel podcasting</span>
+          <span class="brand-sr" id="brand-tag">Comune di Vicopisano</span>
+        </div>
+
+        <div class="header-actions">
+          <button type="button" id="help-button" class="help-button tp-icon-button" aria-label="Aiuto">
+            <span translate="no" class="material-symbols-rounded" aria-hidden="true">help</span>
+          </button>
+          <div class="global-language-selector" aria-label="Selettore lingua del sito">
+            <button type="button" id="global-language-current" class="global-language-current tp-chip" aria-haspopup="listbox" aria-controls="global-language-chips" aria-expanded="false">
+              <span translate="no" class="global-language-current-icon material-symbols-rounded" aria-hidden="true">language</span>
+              <span id="global-language-current-label">Italiano</span>
+              <span translate="no" class="material-symbols-rounded" aria-hidden="true">expand_more</span>
+            </button>
+            <div id="global-language-chips" class="language-chips" role="listbox"></div>
+          </div>
+        </div>
+      </header>
+      <main id="main-content" tabindex="-1">
+        <section class="intro-panel" aria-labelledby="landing-title">
+          <div class="intro-hero-row">
+            <div class="intro-visual">
+              <div class="mascot-motion-shell mascot-motion-shell--hero" data-mascot-motion="hero">
+                <div class="mascot-breathing-shell">
+                  <img
+                    id="hero-mascot"
+                    class="intro-portrait"
+                    src="assets/mascotte-mouth/mascotte_B.webp?v=20261229-ufficiale"
+                    alt=""
+                  />
+                </div>
+              </div>
+            </div>
+            <div class="intro-copy">
+              <p class="eyebrow" id="eyebrow-text"></p>
+              <h1 id="landing-title" lang="it" translate="no">Buondì!</h1>
+              <div class="intro-quote-block" id="intro-quote-block">
+                <p class="intro intro-lead intro-quote-title" id="intro-lead-text">Sono Filippo Brunelleschi.</p>
+                <p class="intro intro-quote" id="intro-text">Vieni con me alla scoperta di Vicopisano:
+tra torri, camminamenti e storie nascoste,
+ti accompagnerò tappa dopo tappa.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <div class="route-experience">
+          <section class="map-stage" aria-label="Mappa interattiva del percorso">
+            <div class="map-stage-frame">
+              <div class="map-floating-controls" role="group" aria-label="Controlli mappa">
+                <button
+                  type="button"
+                  id="map-recenter-button"
+                  class="map-action-button tp-icon-button tp-map-control"
+                  aria-label="Centra tutte le tappe"
+                  aria-pressed="false"
+                >
+                  <span translate="no" class="map-action-icon material-symbols-rounded" aria-hidden="true">my_location</span>
+                  <span class="map-control-tooltip" aria-hidden="true">Centra tutte le tappe</span>
+                </button>
+                <a
+                  id="map-directions-button"
+                  class="map-action-button map-directions-button tp-icon-button tp-map-control"
+                  href="#"
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="Apri indicazioni"
+                  hidden
+                >
+                  <span translate="no" class="map-action-icon directions-icon material-symbols-rounded" aria-hidden="true">location_on</span>
+                  <span class="map-control-tooltip" aria-hidden="true">Apri indicazioni</span>
+                </a>
+              </div>
+              <div class="map-explore-mascot">
+                <div class="mascot-motion-shell map-explore-mascot-motion" data-mascot-motion="map-explore">
+                  <div class="mascot-breathing-shell">
+                    <img
+                      id="map-explore-mascot-image"
+                      class="map-explore-mascot-image"
+                      src="assets/mascotte-mouth/mascotte_B.webp?v=20261229-ufficiale"
+                      alt=""
+                    />
+                  </div>
+                </div>
+              </div>
+              <button
+                type="button"
+                id="map-fullscreen-button"
+                class="map-fullscreen-button tp-icon-button tp-map-control"
+                aria-label="Apri la mappa a tutto schermo"
+              >
+                <span translate="no" class="map-fullscreen-icon material-symbols-rounded" aria-hidden="true">fullscreen</span>
+              </button>
+              <div id="map" class="map" role="region" aria-label="Mappa interattiva delle tappe"></div>
+              <p id="map-load-status" class="map-load-status" aria-live="polite"></p>
+              <div id="map-explore-stop" class="map-explore-stop" aria-live="polite" hidden>
+                <span id="map-explore-stop-number" class="map-explore-stop-number"></span>
+                <span id="map-explore-stop-title" class="map-explore-stop-title"></span>
+                <span id="map-explore-stop-audio" translate="no" class="map-explore-stop-audio material-symbols-rounded" aria-hidden="true"></span>
+                <button type="button" id="map-explore-open-player" class="map-explore-open-player tp-map-control" aria-label="Apri player">
+                  <span translate="no" class="material-symbols-rounded" aria-hidden="true">open_in_full</span>
+                </button>
+              </div>
+            </div>
+          </section>
+
+          <aside id="stop-preview" class="stop-preview TPStopPreview" aria-live="polite" aria-atomic="true" hidden>
+            <div class="stop-preview-copy">
+              <div class="stop-preview-heading">
+                <span id="stop-preview-number" class="stop-preview-number"></span>
+                <div>
+                  <h2 id="stop-preview-title" class="stop-preview-title"></h2>
+                </div>
+              </div>
+            </div>
+            <img id="stop-preview-image" class="stop-preview-image" src="" alt="" />
+          </aside>
+
+          <section class="stops-panel" aria-labelledby="stops-title">
+            <div class="controls-toolbar">
+              <div class="controls-copy">
+                <h2 id="stops-title">Tappe del percorso</h2>
+                <p id="stops-subtitle" hidden></p>
+              </div>
+            </div>
+            <p id="stop-selection-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p>
+            <ul id="stops-list" class="stops-list" aria-label="Elenco delle tappe"></ul>
+          </section>
+        </div>
+      </main>
+      <p id="map-live-caption" class="map-live-caption" aria-hidden="true" hidden></p>
+    </div>
+
+    <div id="mini-player" class="mini-player TPMiniPlayer tp-mini-player is-hidden">
+      <div
+        id="mini-player-open"
+        class="mini-player-main"
+        role="button"
+        tabindex="0"
+        aria-label="Apri player a schermo intero"
+      >
+        <img
+          id="mini-player-artwork"
+          class="mini-player-artwork"
+          src="mascotte_vicopisano.webp?v=20261229-ufficiale"
+          alt="Artwork della traccia"
+        />
+        <span class="mini-player-text">
+          <strong id="mini-player-title"><span class="mini-player-title-track"></span></strong>
+          <span id="mini-player-subtitle"></span>
+        </span>
+      </div>
+
+      <div class="mini-player-center">
+        <div class="mini-player-controls" aria-label="Controlli player compatto">
+          <div class="mini-player-transport-group">
+            <button
+              type="button"
+              id="mini-player-previous-track"
+              class="mini-player-control mini-player-track-control tp-audio-control tp-audio-control--secondary"
+              aria-label="Traccia precedente"
+              title="Traccia precedente"
+            >
+              <svg class="brand-skip" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><path d="M32 60V140" fill="none" stroke="currentColor" stroke-width="17" stroke-linecap="round"/><path transform="translate(46 0)" d="M52 62 L30 88 Q22 100 30 112 L52 138 M82 62 L60 88 Q52 100 60 112 L82 138" fill="none" stroke="currentColor" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button
+              type="button"
+              id="mini-player-prev"
+              class="mini-player-control tp-audio-control tp-audio-control--secondary"
+              aria-label="Indietro di 10 secondi"
+            >
+              <span translate="no" class="material-symbols-rounded" aria-hidden="true">replay_10</span>
+            </button>
+            <button type="button" id="mini-player-toggle" class="mini-player-toggle tp-audio-control tp-audio-control--primary" aria-label="Play">
+              <span translate="no" class="playback-icon material-symbols-rounded" aria-hidden="true">play_arrow</span>
+            </button>
+            <button
+              type="button"
+              id="mini-player-next"
+              class="mini-player-control tp-audio-control tp-audio-control--secondary"
+              aria-label="Avanti di 10 secondi"
+            >
+              <span translate="no" class="material-symbols-rounded" aria-hidden="true">forward_10</span>
+            </button>
+            <button
+              type="button"
+              id="mini-player-next-track"
+              class="mini-player-control mini-player-track-control tp-audio-control tp-audio-control--secondary"
+              aria-label="Traccia successiva"
+              title="Traccia successiva"
+            >
+              <svg class="brand-skip" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><path d="M168 60V140" fill="none" stroke="currentColor" stroke-width="17" stroke-linecap="round"/><path transform="matrix(-1 0 0 1 154 0)" d="M52 62 L30 88 Q22 100 30 112 L52 138 M82 62 L60 88 Q52 100 60 112 L82 138" fill="none" stroke="currentColor" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+          <button type="button" id="mini-player-speed-button" class="mini-player-control mini-player-speed-button tp-audio-control tp-audio-control--secondary" aria-label="Velocità di riproduzione: x1" title="Velocità di riproduzione: x1">
+            <span id="mini-player-speed-label" class="mini-player-speed-label">x1</span>
+          </button>
+        </div>
+
+        <div class="mini-player-timeline">
+          <output
+            id="mini-player-seek-feedback"
+            class="seek-feedback-status sr-only"
+            role="status"
+            aria-live="polite"
+            aria-atomic="true"
+            hidden
+          ></output>
+          <span id="mini-player-current-time" class="mini-player-time" aria-hidden="true">00:00</span>
+          <span class="mini-player-progress">
+            <span id="mini-player-progress-bar" class="mini-player-progress-bar"></span>
+          </span>
+          <input
+            id="mini-player-progress-input"
+            class="mini-player-progress-input"
+            type="range"
+            min="0"
+            max="100"
+            step="0.1"
+            value="0"
+            aria-label="Posizione della traccia"
+          />
+          <span id="mini-player-duration-total" class="mini-player-time" aria-hidden="true">--:--</span>
+        </div>
+      </div>
+
+      <button
+        type="button"
+        id="mini-player-expand"
+        class="mini-player-expand tp-audio-control"
+        aria-label="Apri player a schermo intero"
+        title="Apri player a schermo intero"
+      >
+        <span translate="no" class="material-symbols-rounded" aria-hidden="true">open_in_full</span>
+      </button>
+    </div>
+
+    <section id="player-overlay" class="player-overlay TPPlayerSheet tp-player-sheet is-hidden" aria-hidden="true">
+      <button
+        type="button"
+        id="player-backdrop"
+        class="player-backdrop"
+        aria-label="Chiudi player"
+      ></button>
+      <article class="player-sheet" role="dialog" aria-modal="true" aria-labelledby="detail-title" tabindex="-1">
+        <div class="player-topbar">
+          <div class="player-topbar-leading">
+            <button type="button" id="player-map-button" class="player-topbar-button player-map-button" aria-label="Mostra mappa e player" title="Mostra mappa e player">
+              <span translate="no" class="material-symbols-rounded" aria-hidden="true">map</span>
+            </button>
+            <button type="button" id="player-listen-help-button" class="player-topbar-button player-listen-help-button" aria-label="Guida Full player audio" title="Guida Full player audio" aria-haspopup="dialog"><span translate="no" class="material-symbols-rounded" aria-hidden="true">help</span></button>
+            <button type="button" id="player-recenter-button" class="player-topbar-button player-map-action" aria-label="Trova la mia posizione" title="Trova la mia posizione">
+              <span translate="no" class="material-symbols-rounded" aria-hidden="true">my_location</span>
+            </button>
+            <a id="player-map-directions-button" class="player-topbar-button player-map-action" href="#" target="_blank" rel="noopener noreferrer" aria-label="Apri indicazioni su Google Maps" title="Apri indicazioni su Google Maps">
+              <span translate="no" class="material-symbols-rounded" aria-hidden="true">location_on</span>
+            </a>
+          </div>
+          <div class="player-topbar-trailing">
+            <button type="button" id="player-map-help-button" class="player-topbar-button player-map-help-button" aria-label="Guida Mappa e player" title="Guida Mappa e player" aria-haspopup="dialog"><span translate="no" class="material-symbols-rounded" aria-hidden="true">help</span></button>
+            <button type="button" id="player-close-button" class="player-close-button" aria-label="Chiudi player">
+              <span translate="no" class="material-symbols-rounded" aria-hidden="true">close</span>
+            </button>
+          </div>
+        </div>
+        <div id="player-artwork" class="player-artwork">
+          <div class="player-artwork-stack" aria-live="off">
+            <img
+              id="detail-artwork-image"
+              class="detail-artwork-image player-artwork-layer is-photo-layer"
+              src="mascotte_vicopisano.webp?v=20261229-ufficiale"
+              alt="Immagine della traccia"
+            />
+            <div
+              class="player-artwork-layer is-mascot-layer mascot-motion-shell"
+              data-mascot-motion="detail"
+            >
+              <div class="mascot-breathing-shell">
+                <img
+                  id="detail-mascot-image"
+                  class="detail-mascot-image"
+                  src="assets/mascotte-mouth/mascotte_B.webp?v=20261229-ufficiale"
+                  alt="Mascotte animata di Brunelleschi"
+                />
+              </div>
+            </div>
+          </div>
+          <button
+            type="button"
+            id="artwork-flip-toggle"
+            class="artwork-flip-toggle"
+            aria-label="Mostra mascotte animata"
+            aria-pressed="false"
+          >
+            <span translate="no" class="material-symbols-rounded" aria-hidden="true">swap_horiz</span>
+          </button>
+        </div>
+        <div class="player-side">
+          <div class="player-meta">
+            <p id="detail-status" class="detail-status"></p>
+            <div class="player-title-row">
+              <p id="detail-number" class="player-kicker"></p>
+              <h2 id="detail-title"><span id="detail-title-text" class="player-title-text"></span></h2>
+            </div>
+            <p id="detail-duration" class="detail-duration"></p>
+            <p id="detail-photo-credit" class="detail-photo-credit" hidden></p>
+          </div>
+          <div id="audio-wrapper" class="audio-wrapper"></div>
+          <p id="audio-feedback" class="audio-feedback" aria-live="polite"></p>
+          <div class="player-timeline">
+            <output
+              id="player-seek-feedback"
+              class="seek-feedback-status sr-only"
+              role="status"
+              aria-live="polite"
+              aria-atomic="true"
+              hidden
+            ></output>
+            <span id="player-current-time" class="player-time" aria-hidden="true">00:00</span>
+            <input
+              id="player-progress-input"
+              class="player-progress-input"
+              type="range"
+              min="0"
+              max="100"
+              step="0.1"
+              value="0"
+              aria-label="Posizione della traccia"
+            />
+            <span id="player-duration-total" class="player-time" aria-hidden="true">00:00</span>
+          </div>
+          <div class="player-command-row">
+            <div class="player-language-row">
+              <div id="player-language-selector" class="player-language-selector" aria-label="Selettore lingua del player">
+                <button type="button" id="player-language-current" class="player-language-current tp-chip" aria-haspopup="listbox" aria-controls="player-language-chips" aria-expanded="false">
+                  <span id="player-language-current-label">Italiano</span>
+                  <span translate="no" class="material-symbols-rounded" aria-hidden="true">expand_more</span>
+                </button>
+                <p class="player-language-label" id="player-language-label">Lingua disponibile per la Tappa 1</p>
+              <div id="player-language-chips" class="language-chips" role="listbox"></div>
+              </div>
+            </div>
+            <div class="player-controls" aria-label="Controlli player">
+              <div class="player-transport-group">
+                <button type="button" id="player-previous-track" class="player-control-button player-track-control tp-audio-control tp-audio-control--secondary" aria-label="Tappa precedente" title="Tappa precedente">
+                  <svg class="brand-skip" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><path d="M32 60V140" fill="none" stroke="currentColor" stroke-width="17" stroke-linecap="round"/><path transform="translate(46 0)" d="M52 62 L30 88 Q22 100 30 112 L52 138 M82 62 L60 88 Q52 100 60 112 L82 138" fill="none" stroke="currentColor" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+                <button type="button" id="player-prev-button" class="player-control-button tp-audio-control tp-audio-control--secondary" aria-label="Indietro di 10 secondi">
+                  <span translate="no" class="material-symbols-rounded" aria-hidden="true">replay_10</span>
+                </button>
+                <button type="button" id="player-play-button" class="player-control-button tp-audio-control tp-audio-control--primary is-primary" aria-label="Riproduci audio">
+                  <span translate="no" class="playback-icon material-symbols-rounded" aria-hidden="true">play_arrow</span>
+                </button>
+                <button type="button" id="player-next-button" class="player-control-button tp-audio-control tp-audio-control--secondary" aria-label="Avanti di 10 secondi">
+                  <span translate="no" class="material-symbols-rounded" aria-hidden="true">forward_10</span>
+                </button>
+                <button type="button" id="player-next-track" class="player-control-button player-track-control tp-audio-control tp-audio-control--secondary" aria-label="Tappa successiva" title="Tappa successiva">
+                  <svg class="brand-skip" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><path d="M168 60V140" fill="none" stroke="currentColor" stroke-width="17" stroke-linecap="round"/><path transform="matrix(-1 0 0 1 154 0)" d="M52 62 L30 88 Q22 100 30 112 L52 138 M82 62 L60 88 Q52 100 60 112 L82 138" fill="none" stroke="currentColor" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+              </div>
+              <a
+                id="player-directions-button"
+                class="player-control-button player-directions-button tp-audio-control tp-audio-control--secondary"
+                href="#"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="Apri indicazioni"
+                title="Apri indicazioni"
+                hidden
+              >
+                  <span translate="no" class="directions-icon material-symbols-rounded" aria-hidden="true">location_on</span>
+              </a>
+              <button type="button" id="player-speed-button" class="player-control-button player-speed-button tp-audio-control tp-audio-control--secondary" aria-label="Velocità di riproduzione: x1" title="Velocità di riproduzione: x1">
+                <span id="player-speed-label" class="player-speed-label">x1</span>
+              </button>
+            </div>
+          </div>
+          <div class="player-stop-navigation" aria-label="Navigazione tra tappe">
+            <div id="player-previous-preview" class="player-stop-preview player-previous-preview" hidden>
+              <div class="player-next-preview-content">
+                <img id="player-previous-preview-image" class="player-next-preview-image" src="" alt="" />
+                <div class="player-next-preview-copy">
+                  <span class="player-next-preview-label" id="player-previous-preview-label">Tappa precedente</span>
+                  <strong id="player-previous-preview-title"></strong>
+                </div>
+              </div>
+              <button type="button" id="player-previous-stop-button" class="player-next-stop-button" aria-label="Apri tappa precedente" title="Apri tappa precedente">
+                <svg viewBox="0 0 200 200" aria-hidden="true" focusable="false"><path d="M52 62 L30 88 Q22 100 30 112 L52 138 M82 62 L60 88 Q52 100 60 112 L82 138" fill="none" stroke="currentColor" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+            <div id="player-next-preview" class="player-stop-preview player-next-preview" hidden>
+              <div class="player-next-preview-content">
+                <img id="player-next-preview-image" class="player-next-preview-image" src="" alt="" />
+                <div class="player-next-preview-copy">
+                  <span class="player-next-preview-label" id="player-next-preview-label">Prossima tappa</span>
+                  <strong id="player-next-preview-title"></strong>
+                </div>
+              </div>
+              <button type="button" id="player-next-stop-button" class="player-next-stop-button" aria-label="Apri prossima tappa" title="Apri prossima tappa">
+                <svg viewBox="0 0 200 200" aria-hidden="true" focusable="false"><path transform="matrix(-1 0 0 1 200 0)" d="M52 62 L30 88 Q22 100 30 112 L52 138 M82 62 L60 88 Q52 100 60 112 L82 138" fill="none" stroke="currentColor" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+        <aside id="player-transcript-dock" class="player-transcript-dock" aria-label="Trascrizione">
+          <div id="player-mobile-live-transcript" class="player-mobile-live-transcript" role="region" aria-label="Trascrizione" hidden>
+            <div id="player-mobile-live-transcript-scroll" class="player-mobile-live-transcript-scroll" aria-live="polite"></div>
+          </div>
+          <details class="detail-copy detail-copy-trigger" id="detail-copy-box">
+            <summary id="detail-copy-title" aria-label="Trascrizione" aria-controls="detail-copy-panel" title="Trascrizione">
+              <span class="player-transcript-summary-main">
+                <span translate="no" class="detail-copy-summary-icon material-symbols-rounded" aria-hidden="true">article</span>
+                <span id="detail-copy-label" class="player-transcript-label">Trascrizione</span>
+              </span>
+              <span translate="no" class="player-transcript-chevron material-symbols-rounded" aria-hidden="true">expand_more</span>
+            </summary>
+            <div id="detail-copy-panel" class="detail-copy-content player-transcript-panel" role="region" aria-labelledby="detail-copy-title" hidden>
+              <p id="detail-description"></p>
+              <span id="transcript-scroll-indicator" class="transcript-scroll-indicator" aria-hidden="true" hidden>
+                <span id="transcript-scroll-thumb" class="transcript-scroll-thumb"></span>
+              </span>
+            </div>
+          </details>
+        </aside>
+      </article>
+    </section>
+
+    <div id="player-context-guide" class="player-context-guide is-hidden" role="dialog" aria-modal="true" aria-labelledby="player-context-guide-text" aria-describedby="player-context-guide-progress" aria-hidden="true">
+      <div class="player-context-guide-veil" aria-hidden="true"></div>
+      <div id="player-context-guide-card" class="player-context-guide-card" tabindex="-1">
+        <p id="player-context-guide-progress" class="player-context-guide-progress"></p>
+        <p id="player-context-guide-text" class="player-context-guide-text"></p>
+        <div class="player-context-guide-actions">
+          <button id="player-context-guide-close" class="guide-button guide-button-secondary" type="button" aria-label="Chiudi guida">×</button>
+          <button id="player-context-guide-prev" class="guide-button guide-button-secondary" type="button" aria-label="Indietro"><span translate="no" class="material-symbols-rounded" aria-hidden="true">arrow_back</span></button>
+          <button id="player-context-guide-next" class="guide-button guide-button-primary" type="button" aria-label="Avanti"><span translate="no" class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></button>
+        </div>
+      </div>
+      <div id="player-context-guide-exit-confirm" class="guide-exit-confirm player-context-guide-exit-confirm" role="alertdialog" aria-modal="true" aria-labelledby="player-context-guide-exit-confirm-title" hidden>
+        <h2 id="player-context-guide-exit-confirm-title"></h2>
+        <div class="guide-exit-confirm-actions">
+          <button type="button" id="player-context-guide-exit-confirm-continue" class="guide-button guide-button-secondary"></button>
+          <button type="button" id="player-context-guide-exit-confirm-stop" class="guide-button guide-button-primary"></button>
+        </div>
+      </div>
+    </div>
+
+    <script src="assets/leaflet/leaflet.js?v=1.9.4"></script>
+    <script src="languages-extra.js?v=20261229-guida"></script>
+    <script src="multilingual-data.js?v=20261111-multilingue"></script>
+    <script src="multilingual-extra.js?v=20261117-zhar"></script>
+    <script src="tp-sito.js?v=20261125-csp"></script>
+    <script src="comune.js?v=20261222-credito-torri-gemelle"></script>
+    <script src="app.js?v=20261229-guida"></script>
+    <script src="brand-extras.js?v=20261118-zo"></script>
+    <script src="brand-guide.js?v=20261209-testo-normale"></script>
+    <script src="tp-controlli.js?v=20261125-r9"></script>
+    <script type="module" src="mascotte-3d.js?v=20261229-guida"></script>
+  </body>
+</html>
